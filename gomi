@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>GOMI | Gomitas con Chile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #8B0000;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            border-bottom: 2px solid #8B0000;
+            padding-bottom: 10px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .productos {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .producto {
+            flex: 1 1 250px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        button {
+            background-color: #8B0000;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #a80000;
+        }
+
+        @media (max-width: 768px) {
+            .productos {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GOMI</h1>
+    <p>Gomitas con Chile | Dulce + Picante en el equilibrio perfecto</p>
+</header>
+
+<nav>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#productos">Productos</a>
+    <a href="#mision">Misión y Visión</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <div class="card">
+        <p>
+            GOMI es una microempresa dedicada a la elaboración de gomitas enchiladas artesanales.
+            Ofrecemos productos de calidad con diferentes niveles de picante,
+            dirigidos principalmente a niños, adolescentes y jóvenes que disfrutan
+            sabores intensos y experiencias diferentes.
+        </p>
+    </div>
+</section>
+
+<section id="productos">
+    <h2>Nuestros Productos</h2>
+    <div class="productos">
+
+        <div class="producto">
+            <h3>Vaso Individual</h3>
+            <p>Gomitas con chile en presentación clásica.</p>
+            <p><strong>Desde $25 MXN</strong></p>
+            <button>Ordenar</button>
+        </div>
+
+        <div class="producto">
+            <h3>Presentación Premium</h3>
+            <p>Mayor cantidad y combinación especial de salsas.</p>
+            <p><strong>Desde $40 MXN</strong></p>
+            <button>Ordenar</button>
+        </div>
+
+        <div class="producto">
+            <h3>Personalizado</h3>
+            <p>Elige tu nivel de picante y tipo de gomita.</p>
+            <p><strong>Precio variable</strong></p>
+            <button>Ordenar</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="mision">
+    <h2>Misión</h2>
+    <div class="card">
+        <p>
+            Ofrecer gomitas enchiladas de calidad, con sabores equilibrados y
+            opciones personalizadas, a precios accesibles.
+        </p>
+    </div>
+
+    <h2>Visión</h2>
+    <div class="card">
+        <p>
+            Convertirnos en una marca reconocida a nivel local por nuestro sabor,
+            calidad y atención cercana al cliente.
+        </p>
+    </div>
+
+    <h2>Valores</h2>
+    <div class="card">
+        <p>Calidad • Responsabilidad • Creatividad • Compromiso • Honestidad</p>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <div class="card">
+        <p><strong>Ubicación:</strong> Zona urbana (cerca de escuelas)</p>
+        <p><strong>Teléfono:</strong> 000-000-0000</p>
+        <p><strong>Instagram:</strong> @gomi_oficial</p>
+        <p><strong>Horarios:</strong> Lunes a Viernes 3:00 PM - 8:00 PM</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 GOMI - Gomitas con Chile | Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
